@@ -141,7 +141,7 @@ En un equipo de seis, tuve dos roles:
 | v8 | Prototipo experimental de narración libre en inglés: 33 dolencias básicas y mediciones que se recalculan según lo que se cuenta |
 | **v10** | **Versión oficial**: malla anatómica real en el visor 3D y el caso clínico completo, de la alerta hasta el reporte enviado a la Tierra |
 
-También trabajé con Ezequiel en un prototipo con **RandomForest** sobre datos simulados, que mostraba cómo un modelo mejora con más casos. Al final el equipo no lo usó para decidir alarmas; abajo explico por qué.
+También trabajé con Santiago en un prototipo con **RandomForest** sobre datos simulados, que mostraba cómo un modelo mejora con más casos. Al final el equipo no lo usó para decidir alarmas; abajo explico por qué.
 
 <img src="media/divisor.png" width="100%" alt="">
 
@@ -175,14 +175,14 @@ En total, **1 828 observaciones**, cada una marcada como real, simulada o deriva
 
 ## El equipo
 
-| Integrante | Rol |
-|---|---|
-| **Nardia Brito** | Coordinación, rúbrica y mentorías · frontend de las tabletas |
-| André Castillo | Pitch, presentación y diseño |
-| Arelys | Investigación médica y documentación |
-| Valeska | Base de datos y backend |
-| Ezequiel Reyes García | Análisis de datos y prototipo de IA |
-| David | Revisión del backend y sus servicios |
+| Integrante | Rol en GUARDIÁN | En AIAA ESPOL |
+|---|---|---|
+| **Nardia** | Coordinación, rúbrica y mentorías · frontend de las tabletas | Coordinadora de proyectos de investigación |
+| Andre | Pitch, presentación y diseño | Presidente del capítulo |
+| Arelys | Investigación médica y documentación | Miembro |
+| Valeska | Base de datos y backend | Miembro |
+| Santiago | Análisis de datos y prototipo de IA | Miembro |
+| David | Revisión del backend y sus servicios | Miembro |
 
 El backend completo, con la base de datos, la detección y la API, está en el repositorio del equipo: **[valboder/NASA-Space-challenge-2026](https://github.com/valboder/NASA-Space-challenge-2026)**.
 
